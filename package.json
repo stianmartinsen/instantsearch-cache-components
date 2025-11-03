@@ -6,9 +6,11 @@
     "start": "next start"
   },
   "dependencies": {
+    "algoliasearch": "^5.42.0",
     "next": "canary",
     "react": "19.2.0",
-    "react-dom": "19.2.0"
+    "react-dom": "19.2.0",
+    "react-instantsearch": "^7.17.0"
   },
   "devDependencies": {
     "@types/node": "^22",

@@ -1,3 +1,7 @@
+import Link from "next/link";
+
+import "./app.css";
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -5,7 +9,14 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        <nav>
+          <Link href="/">Home</Link>
+          <Link href="/search">Search</Link>
+        </nav>
+
+        {children}
+      </body>
     </html>
   );
 }
